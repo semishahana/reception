@@ -11,14 +11,13 @@
     :root {
       --bg-paper: #efe8dc;
       --bg-card: #faf7f2;
-      --bg-warm: #e6dccb;
-      --ink-brown: #473625;
-      --ink-muted: #7d6952;
+      --ink-brown: #5b4328;
+      --ink-muted: #7c674e;
       --gold-seal: #c9a252;
       --gold-deep: #96722b;
       --env-brown: #b57c4c;
       --env-dark: #966136;
-      --line-soft: rgba(150, 114, 43, 0.28);
+      --line-soft: rgba(150, 114, 43, 0.26);
     }
 
     * {
@@ -34,12 +33,23 @@
     body {
       background: var(--bg-paper);
       color: var(--ink-brown);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       line-height: 1.6;
       overflow-x: hidden;
     }
 
-    /* INTRO SCREEN (SCREENSHOT 1 STYLE) */
+    .script-name {
+      font-family: 'Alex Brush', cursive;
+      font-weight: 400;
+      color: #6c5032;
+    }
+
+    .serif-caps {
+      font-family: 'Cinzel', Georgia, serif;
+      text-transform: uppercase;
+    }
+
+    /* INTRO SCREEN */
     .intro-screen {
       min-height: 100vh;
       padding: 46px 18px 54px;
@@ -52,7 +62,6 @@
         radial-gradient(circle at 12% 14%, rgba(255, 255, 255, 0.65), transparent 36%),
         radial-gradient(circle at 88% 82%, rgba(210, 189, 156, 0.45), transparent 42%),
         var(--bg-paper);
-      position: relative;
     }
 
     .intro-screen.hidden-intro {
@@ -60,42 +69,34 @@
     }
 
     .top-micro {
-      font-family: 'Cinzel', serif;
       font-size: 0.72rem;
       letter-spacing: 0.34em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 10px;
     }
 
     .script-hero-names {
-      font-family: 'Alex Brush', cursive;
-      font-size: clamp(3.3rem, 11vw, 5.2rem);
-      font-weight: 400;
-      color: #6f5232;
+      font-size: clamp(3.4rem, 11vw, 5.2rem);
       line-height: 1.05;
       margin-bottom: 8px;
     }
 
     .script-hero-names span.amp {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
-      font-size: 0.68em;
-      margin: 0 6px;
+      font-size: 0.56em;
+      margin: 0 8px;
       color: var(--ink-muted);
     }
 
     .invite-line {
-      font-family: 'Cinzel', serif;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 12px;
     }
 
     .hero-date-caps {
-      font-family: 'Cinzel', serif;
       font-size: clamp(0.95rem, 2.8vw, 1.25rem);
       letter-spacing: 0.3em;
       color: var(--ink-brown);
@@ -175,7 +176,7 @@
       align-items: center;
       justify-content: center;
       font-family: 'Alex Brush', cursive;
-      font-size: 1.25rem;
+      font-size: 1.35rem;
       color: #6d4f16;
       z-index: 4;
     }
@@ -189,8 +190,8 @@
       outline-offset: 4px;
       padding: 13px 34px;
       border-radius: 999px;
-      font-family: 'Cinzel', serif;
-      font-size: 0.72rem;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.7rem;
       letter-spacing: 0.26em;
       text-transform: uppercase;
       cursor: pointer;
@@ -217,7 +218,6 @@
         radial-gradient(circle at 10% 15%, rgba(255, 255, 255, 0.6), transparent 36%),
         radial-gradient(circle at 90% 85%, rgba(214, 194, 162, 0.42), transparent 40%),
         var(--bg-paper);
-      position: relative;
     }
 
     .editorial-section.alt-bg {
@@ -231,7 +231,7 @@
       margin: 0 auto;
     }
 
-    /* TORN PAPER CARD (SCREENSHOT 2 STYLE) */
+    /* TORN PAPER CARD */
     .torn-card-outer {
       position: relative;
       max-width: 560px;
@@ -279,68 +279,58 @@
     }
 
     .sheet-eyebrow {
-      font-family: 'Cinzel', serif;
       font-size: 0.7rem;
       letter-spacing: 0.3em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 14px;
     }
 
     .sheet-bless-intro {
       font-style: italic;
-      font-size: 1.24rem;
-      color: #6d573e;
-      line-height: 1.42;
-      margin-bottom: 16px;
+      font-size: 1.25rem;
+      color: #776046;
+      line-height: 1.45;
+      margin-bottom: 18px;
     }
 
     .sheet-couple-stack {
-      font-family: 'Alex Brush', cursive;
-      font-size: clamp(3.1rem, 9.5vw, 4.5rem);
-      color: #6b4f30;
+      font-size: clamp(3.3rem, 10vw, 4.7rem);
       line-height: 1.02;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     .sheet-couple-stack .amp-line {
       display: block;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
-      font-size: 1.5rem;
+      font-size: 1.25rem;
       color: var(--ink-muted);
-      line-height: 1;
+      line-height: 1.1;
       margin: 4px 0;
     }
 
     .sheet-on-label {
-      font-family: 'Cinzel', serif;
       font-size: 0.68rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 8px;
     }
 
     .sheet-big-date {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.15rem, 3.6vw, 1.6rem);
+      font-size: clamp(1.15rem, 3.6vw, 1.58rem);
       letter-spacing: 0.14em;
       color: var(--ink-brown);
       margin-bottom: 6px;
     }
 
     .sheet-day-caps {
-      font-family: 'Cinzel', serif;
       font-size: 0.76rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 14px;
     }
 
     .sheet-time-line {
-      font-family: 'Cinzel', serif;
       font-size: 0.96rem;
       letter-spacing: 0.18em;
       color: var(--ink-brown);
@@ -348,19 +338,15 @@
     }
 
     .sheet-at-label {
-      font-family: 'Cinzel', serif;
       font-size: 0.68rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 8px;
     }
 
     .sheet-venue-caps {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.05rem, 3.2vw, 1.42rem);
+      font-size: clamp(1.05rem, 3.2vw, 1.4rem);
       letter-spacing: 0.18em;
-      text-transform: uppercase;
       color: var(--ink-brown);
     }
 
@@ -370,10 +356,10 @@
       margin-top: 4px;
     }
 
-    /* COUNTDOWN SECTION (SCREENSHOT 3 STYLE) */
+    /* COUNTDOWN SECTION */
     .countdown-heading {
       text-align: center;
-      font-size: clamp(2.1rem, 5.5vw, 3.1rem);
+      font-size: clamp(2.1rem, 5.5vw, 3rem);
       font-weight: 400;
       color: #674e33;
       margin-bottom: 10px;
@@ -426,10 +412,8 @@
     }
 
     .torn-cd-lbl {
-      font-family: 'Cinzel', serif;
       font-size: 0.62rem;
       letter-spacing: 0.24em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-top: 6px;
     }
@@ -441,7 +425,7 @@
       color: #6b553d;
     }
 
-    /* SCHEDULE ROW (SCREENSHOT 4 STYLE) */
+    /* SCHEDULE ROW */
     .schedule-stack {
       max-width: 660px;
       margin: 0 auto;
@@ -482,7 +466,6 @@
       font-size: clamp(1.5rem, 3.8vw, 2.05rem);
       color: #8c6927;
       line-height: 1.1;
-      font-weight: 500;
     }
 
     .sched-title {
@@ -499,13 +482,11 @@
       text-align: right;
     }
 
-    /* VENUE SHOWCASE (SCREENSHOT 5 STYLE) */
+    /* VENUE SHOWCASE */
     .venue-top-label {
       text-align: center;
-      font-family: 'Cinzel', serif;
       font-size: 0.7rem;
       letter-spacing: 0.32em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 8px;
     }
@@ -541,16 +522,13 @@
     }
 
     .vtc-kicker {
-      font-family: 'Cinzel', serif;
       font-size: 0.64rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 12px;
     }
 
     .vtc-name {
-      font-family: 'Cinzel', serif;
       font-size: 1.12rem;
       letter-spacing: 0.14em;
       line-height: 1.45;
@@ -565,7 +543,6 @@
     }
 
     .vtc-date {
-      font-family: 'Cinzel', serif;
       font-size: 0.88rem;
       letter-spacing: 0.12em;
       color: var(--ink-brown);
@@ -589,7 +566,7 @@
       outline-offset: 3px;
       padding: 10px 22px;
       border-radius: 999px;
-      font-family: 'Cinzel', serif;
+      font-family: 'Cinzel', Georgia, serif;
       font-size: 0.64rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
@@ -666,9 +643,10 @@
     }
 
     .map-pin-title {
-      font-family: 'Cinzel', serif;
+      font-family: 'Cinzel', Georgia, serif;
       font-size: 0.72rem;
       letter-spacing: 0.16em;
+      text-transform: uppercase;
       color: var(--ink-brown);
       font-weight: 600;
     }
@@ -678,7 +656,7 @@
       color: var(--ink-muted);
     }
 
-    /* FINAL HEARTFELT LETTER (SCREENSHOT 6 STYLE) */
+    /* FINAL HEARTFELT LETTER */
     .final-letter-sheet {
       max-width: 620px;
       margin: 0 auto;
@@ -698,10 +676,8 @@
     }
 
     .letter-kicker {
-      font-family: 'Cinzel', serif;
       font-size: 0.7rem;
       letter-spacing: 0.32em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-bottom: 10px;
     }
@@ -718,20 +694,16 @@
     }
 
     .letter-sign-kicker {
-      font-family: 'Cinzel', serif;
       font-size: 0.68rem;
       letter-spacing: 0.28em;
-      text-transform: uppercase;
       color: var(--ink-muted);
       margin-top: 10px;
       margin-bottom: 8px;
     }
 
     .letter-sign-names {
-      font-family: 'Alex Brush', cursive;
-      font-size: clamp(2.5rem, 7vw, 3.6rem);
-      color: #6b4f30;
-      line-height: 1.1;
+      font-size: clamp(2.8rem, 7.5vw, 3.9rem);
+      line-height: 1.08;
       margin-bottom: 24px;
     }
 
@@ -745,7 +717,7 @@
       background: radial-gradient(circle at 32% 28%, #e8cb84, var(--gold-seal) 58%, var(--gold-deep) 100%);
       box-shadow: 0 6px 14px rgba(71, 54, 37, 0.22);
       font-family: 'Alex Brush', cursive;
-      font-size: 1.18rem;
+      font-size: 1.28rem;
       color: #6d4f16;
     }
 
@@ -774,10 +746,10 @@
 <body>
   <!-- INTRO SCREEN -->
   <section class="intro-screen" id="introScreen">
-    <div class="top-micro">In The Name Of Allah</div>
-    <h1 class="script-hero-names">Shefin <span class="amp">&amp;</span> Sameera</h1>
-    <div class="invite-line">Invite You To Their Reception</div>
-    <div class="hero-date-caps">26 DECEMBER 2026</div>
+    <div class="top-micro serif-caps">In The Name Of Allah</div>
+    <h1 class="script-name script-hero-names">Shefin <span class="amp">&amp;</span> Sameera</h1>
+    <div class="invite-line serif-caps">Invite You To Their Reception</div>
+    <div class="hero-date-caps serif-caps">26 DECEMBER 2026</div>
 
     <div class="env-box-wrap" onclick="revealInvitation()" role="button" tabindex="0" aria-label="Open wedding invitation">
       <div class="env-body">
@@ -800,24 +772,24 @@
         <div class="torn-card-outer">
           <div class="tape-strip">بسم الله الرحمن الرحيم</div>
           <div class="torn-sheet">
-            <div class="sheet-eyebrow">In The Name Of Allah</div>
+            <div class="sheet-eyebrow serif-caps">In The Name Of Allah</div>
             <p class="sheet-bless-intro">
               With the blessings of Allah, you are<br />
               invited to the Reception of
             </p>
-            <div class="sheet-couple-stack">
+            <div class="sheet-couple-stack script-name">
               Shefin
               <span class="amp-line">&amp;</span>
               Sameera
             </div>
 
-            <div class="sheet-on-label">On</div>
-            <div class="sheet-big-date">26 DECEMBER 2026</div>
-            <div class="sheet-day-caps">Saturday</div>
-            <div class="sheet-time-line">12:00 PM &ndash; 3:00 PM</div>
+            <div class="sheet-on-label serif-caps">On</div>
+            <div class="sheet-big-date serif-caps">26 DECEMBER 2026</div>
+            <div class="sheet-day-caps serif-caps">Saturday</div>
+            <div class="sheet-time-line serif-caps">12:00 PM &ndash; 3:00 PM</div>
 
-            <div class="sheet-at-label">At</div>
-            <div class="sheet-venue-caps">Alankar Auditorium</div>
+            <div class="sheet-at-label serif-caps">At</div>
+            <div class="sheet-venue-caps serif-caps">Alankar Auditorium</div>
             <div class="sheet-venue-sub">Vattakkinar, Calicut</div>
           </div>
         </div>
@@ -833,19 +805,19 @@
         <div class="torn-cd-grid">
           <div class="torn-cd-tile">
             <div class="torn-cd-num" id="cdDays">00</div>
-            <div class="torn-cd-lbl">Days</div>
+            <div class="torn-cd-lbl serif-caps">Days</div>
           </div>
           <div class="torn-cd-tile">
             <div class="torn-cd-num" id="cdHours">00</div>
-            <div class="torn-cd-lbl">Hours</div>
+            <div class="torn-cd-lbl serif-caps">Hours</div>
           </div>
           <div class="torn-cd-tile">
             <div class="torn-cd-num" id="cdMins">00</div>
-            <div class="torn-cd-lbl">Minutes</div>
+            <div class="torn-cd-lbl serif-caps">Minutes</div>
           </div>
           <div class="torn-cd-tile">
             <div class="torn-cd-num" id="cdSecs">00</div>
-            <div class="torn-cd-lbl">Seconds</div>
+            <div class="torn-cd-lbl serif-caps">Seconds</div>
           </div>
         </div>
 
@@ -874,16 +846,16 @@
     <!-- 4. VENUE & LOCATION -->
     <section class="editorial-section alt-bg">
       <div class="wrap-narrow">
-        <div class="venue-top-label">Where We Celebrate</div>
+        <div class="venue-top-label serif-caps">Where We Celebrate</div>
         <h2 class="venue-main-title">The Venue</h2>
         <div class="ornament-divider">&#9741;</div>
 
         <div class="venue-split">
           <div class="venue-torn-card">
-            <div class="vtc-kicker">The Reception</div>
-            <div class="vtc-name">ALANKAR<br />AUDITORIUM</div>
+            <div class="vtc-kicker serif-caps">The Reception</div>
+            <div class="vtc-name serif-caps">ALANKAR<br />AUDITORIUM</div>
             <div class="vtc-place">Vattakkinar, Calicut</div>
-            <div class="vtc-date">26 DECEMBER 2026</div>
+            <div class="vtc-date serif-caps">26 DECEMBER 2026</div>
             <div class="vtc-day-time">Saturday &middot; 12:00 PM &ndash; 3:00 PM</div>
             <a class="loc-btn-editorial" href="https://share.google/T7dVaMQyJbkEUkiyF" target="_blank" rel="noopener noreferrer">
               Open Location
@@ -911,7 +883,7 @@
     <section class="editorial-section">
       <div class="wrap-narrow">
         <div class="final-letter-sheet">
-          <div class="letter-kicker">From The Bottom Of Our Hearts</div>
+          <div class="letter-kicker serif-caps">From The Bottom Of Our Hearts</div>
           <div class="ornament-divider">&#9741;</div>
 
           <p class="letter-para">
@@ -924,8 +896,8 @@
             Come with your smiles and your duas. Our day won&rsquo;t feel complete without you.
           </p>
 
-          <div class="letter-sign-kicker">With All Our Love,</div>
-          <div class="letter-sign-names">Shefin &amp; Sameera</div>
+          <div class="letter-sign-kicker serif-caps">With All Our Love,</div>
+          <div class="script-name letter-sign-names">Shefin &amp; Sameera</div>
           <div class="letter-bottom-seal">S &amp; S</div>
         </div>
       </div>
