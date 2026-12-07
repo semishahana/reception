@@ -6,7 +6,7 @@
   <title>Shefin &amp; Sameera — Wedding Reception</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;1,400&family=Cinzel:wght@400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-paper: #efe8dc;
@@ -20,10 +20,13 @@
       --line-soft: rgba(150, 114, 43, 0.26);
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-weight: 400 !important;
     }
 
     html {
@@ -34,18 +37,21 @@
       background: var(--bg-paper);
       color: var(--ink-brown);
       font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 300 !important;
       line-height: 1.6;
       overflow-x: hidden;
     }
 
     .script-name {
-      font-family: 'Alex Brush', cursive;
-      font-weight: 400;
-      color: #6c5032;
+      font-family: 'Pinyon Script', 'Alex Brush', cursive;
+      font-weight: 400 !important;
+      font-style: normal;
+      color: #6b4e30;
     }
 
     .serif-caps {
       font-family: 'Cinzel', Georgia, serif;
+      font-weight: 400 !important;
       text-transform: uppercase;
     }
 
@@ -76,15 +82,16 @@
     }
 
     .script-hero-names {
-      font-size: clamp(3.4rem, 11vw, 5.2rem);
-      line-height: 1.05;
+      font-size: clamp(3.3rem, 11vw, 5.1rem);
+      line-height: 1.08;
       margin-bottom: 8px;
     }
 
     .script-hero-names span.amp {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
-      font-size: 0.56em;
+      font-weight: 300 !important;
+      font-size: 0.48em;
       margin: 0 8px;
       color: var(--ink-muted);
     }
@@ -175,8 +182,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Alex Brush', cursive;
-      font-size: 1.35rem;
+      font-family: 'Pinyon Script', 'Alex Brush', cursive;
+      font-size: 1.3rem;
       color: #6d4f16;
       z-index: 4;
     }
@@ -287,6 +294,7 @@
 
     .sheet-bless-intro {
       font-style: italic;
+      font-weight: 300 !important;
       font-size: 1.25rem;
       color: #776046;
       line-height: 1.45;
@@ -295,7 +303,7 @@
 
     .sheet-couple-stack {
       font-size: clamp(3.3rem, 10vw, 4.7rem);
-      line-height: 1.02;
+      line-height: 1.06;
       margin-bottom: 20px;
     }
 
@@ -303,6 +311,7 @@
       display: block;
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
+      font-weight: 300 !important;
       font-size: 1.25rem;
       color: var(--ink-muted);
       line-height: 1.1;
@@ -360,7 +369,7 @@
     .countdown-heading {
       text-align: center;
       font-size: clamp(2.1rem, 5.5vw, 3rem);
-      font-weight: 400;
+      font-weight: 300 !important;
       color: #674e33;
       margin-bottom: 10px;
     }
@@ -408,7 +417,7 @@
       font-size: clamp(2rem, 5vw, 3rem);
       color: #5a4229;
       line-height: 1.05;
-      font-weight: 400;
+      font-weight: 300 !important;
     }
 
     .torn-cd-lbl {
@@ -421,6 +430,7 @@
     .cd-date-caption {
       text-align: center;
       font-style: italic;
+      font-weight: 300 !important;
       font-size: 1.2rem;
       color: #6b553d;
     }
@@ -466,6 +476,7 @@
       font-size: clamp(1.5rem, 3.8vw, 2.05rem);
       color: #8c6927;
       line-height: 1.1;
+      font-weight: 300 !important;
     }
 
     .sched-title {
@@ -494,7 +505,7 @@
     .venue-main-title {
       text-align: center;
       font-size: clamp(2.2rem, 5.6vw, 3.2rem);
-      font-weight: 400;
+      font-weight: 300 !important;
       color: #674e33;
       margin-bottom: 10px;
     }
@@ -551,6 +562,7 @@
 
     .vtc-day-time {
       font-style: italic;
+      font-weight: 300 !important;
       font-size: 1.08rem;
       color: var(--ink-muted);
       margin-bottom: 20px;
@@ -623,6 +635,7 @@
     .map-area-tag {
       position: absolute;
       font-style: italic;
+      font-weight: 300 !important;
       font-size: 0.95rem;
       color: #8b765c;
     }
@@ -648,7 +661,6 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--ink-brown);
-      font-weight: 600;
     }
 
     .map-pin-sub {
@@ -684,6 +696,7 @@
 
     .letter-para {
       font-style: italic;
+      font-weight: 300 !important;
       font-size: clamp(1.18rem, 3vw, 1.44rem);
       color: #5e4830;
       line-height: 1.55;
@@ -702,8 +715,8 @@
     }
 
     .letter-sign-names {
-      font-size: clamp(2.8rem, 7.5vw, 3.9rem);
-      line-height: 1.08;
+      font-size: clamp(2.8rem, 7.5vw, 3.8rem);
+      line-height: 1.1;
       margin-bottom: 24px;
     }
 
@@ -716,8 +729,8 @@
       border-radius: 50%;
       background: radial-gradient(circle at 32% 28%, #e8cb84, var(--gold-seal) 58%, var(--gold-deep) 100%);
       box-shadow: 0 6px 14px rgba(71, 54, 37, 0.22);
-      font-family: 'Alex Brush', cursive;
-      font-size: 1.28rem;
+      font-family: 'Pinyon Script', 'Alex Brush', cursive;
+      font-size: 1.25rem;
       color: #6d4f16;
     }
 
